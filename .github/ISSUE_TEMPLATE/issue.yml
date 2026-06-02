@@ -1,0 +1,40 @@
+name: sytoken.org issue
+description: Report an issue related to the sytoken.org relay.
+title: "[Issue]: "
+labels:
+  - issue
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请不要在公开 issue 中粘贴真实 token、API key、Cookie 或其他敏感信息。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 类型
+      options:
+        - 访问问题
+        - Token 使用问题
+        - 账号或权限问题
+        - 文档或说明问题
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述
+      description: 简要说明现象、期望结果和实际结果。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 如果可以复现，请列出步骤。
+  - type: textarea
+    id: extra
+    attributes:
+      label: 补充信息
+      description: 可以提供截图、错误信息或相关链接，但请先移除敏感内容。
+
